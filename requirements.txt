@@ -1,0 +1,8 @@
+duckdb
+pandas
+requests
+beautifulsoup4
+imageio
+Pillow
+matplotlib
+seaborn

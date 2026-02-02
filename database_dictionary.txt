@@ -1,0 +1,29 @@
+Data Dictionary
+
+dax table:
+
+Column	        Type	Description
+ticker	        TEXT	Company ticker symbol
+company_name	TEXT	Official company name
+sector	        TEXT	Company sector
+
+
+finance table:
+
+Column	      Type	 Description
+ticker	      TEXT	 Company ticker symbol
+current_price REAL   Current price value
+market_cap	  REAL	 Market capitalization
+about         TEXT   Company Description 
+
+entities table:
+
+Column	      Type	 Description
+ticker	      TEXT	 Company ticker symbol
+entity_list	  TEXT	 Named entities found in company descriptions (comma-separated)
+
+cap_sec table:
+
+Column	          Type	 Description
+sector	          TEXT	 Company sector
+total_market_cap  INT    Total value of all sectors inside the index

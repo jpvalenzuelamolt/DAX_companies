@@ -1,0 +1,19 @@
+DSF_final_assignment/
+│
+├─ data/
+│   └─ dax.duckdb             # DuckDB database
+│
+├─ logos/                     # Folder for downloaded company logos
+├─ plots/                     # Folder for generated plots
+│
+├─ 1_1_scrape_dax.py          # Phase 1: scrape company info
+├─ 1_2_scrape_finance.py      # Phase 1: scrape financial info
+├─ 1_3_nlp_entities.py        # Phase 1: NLP for entity extraction
+├─ 1_4_download_logos.py      # Phase 1: download & resize logos
+│
+├─ 2_1_cap_by_sector.py       # Phase 2: total market cap by sector
+├─ 2_2_visuals.py             # Phase 2: visualizations & optional analysis
+│
+├─ README.md
+├─ database_dictionary.txt
+├─ requirements.txt
